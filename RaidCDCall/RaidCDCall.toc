@@ -1,0 +1,17 @@
+## Interface: 50400
+## Title: RaidCDCall
+## Title-esES: RaidCDCall |cff00ccff(avisos de defensivos para ExRT)|r
+## Notes: When you click a defensive cooldown in ExRT Raid Cooldowns it warns the raid, whispers the player and shows an on-screen icon to anyone with the addon.
+## Notes-esES: Al hacer clic en un defensivo de ExRT Raid Cooldowns avisa a la banda, susurra al jugador y muestra un icono en pantalla a quien tenga el addon.
+## Notes-esMX: Al hacer clic en un defensivo de ExRT Raid Cooldowns avisa a la banda, susurra al jugador y muestra un icono en pantalla a quien tenga el addon.
+## Notes-ruRU: При клике на защитную способность в ExRT Raid Cooldowns предупреждает рейд, шепчет игроку и показывает значок на экране у тех, у кого установлен аддон.
+## Notes-ptBR: Ao clicar em um defensivo no ExRT Raid Cooldowns, avisa a raide, sussurra ao jogador e mostra um ícone na tela para quem tiver o addon.
+## Author: Vörn Technologies
+## Version: 2.1.1
+## SavedVariables: RaidCDCallDB
+## Dependencies: ExRT
+
+Vorn.lua
+Core.lua
+Alert.lua
+Config.lua
