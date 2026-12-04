@@ -20,8 +20,37 @@ Cuando el líder o un ayudante hace clic en un defensivo de la lista de Raid Coo
 |---|---|---|
 | **RaidCDCall** | 2.2.5 | **Code › Download ZIP** (carpeta `RaidCDCall`) |
 | **Exorsus Raid Tools (ExRT)** — compatible con WoW 5.4.8 | 2567 (`Interface 50400`) | [ExRT-2567-WoW-5.4.8.zip](descargas/ExRT-2567-WoW-5.4.8.zip?raw=1) |
+| **Configuración de ExRT** *(opcional)* — Raid Cooldowns ya configurado y colocado | para ExRT 2567 | [Configuracion-ExRT-5.4.8.zip](descargas/Configuracion-ExRT-5.4.8.zip?raw=1) |
 
 ExRT solo hace falta para **pedir** defensivos (líder y ayudantes). Para **recibir** los avisos basta con RaidCDCall.
+
+## Configuración opcional de ExRT
+
+Si no quieres configurar ni colocar las columnas de **Raid Cooldowns** a mano, puedes usar la configuración ya hecha. Así quedará en pantalla:
+
+![Columnas de Raid Cooldowns con la configuración incluida](docs/configuracion-exrt.png)
+
+| Columna | Dónde aparece | Hechizos |
+|---|---|---|
+| **1 · Defensivos de banda** | arriba a la izquierda | Tranquilidad, Abrazo vampírico, Aura de devoción, Zona antimagia, Palabra de poder: barrera, Himno divino, Bomba de humo, Grito de reunión, Tótem Enlace de espíritu, Tótem Marea de sanación, Estandarte desmoralizador, Evitar daño |
+| **3 · Ofensivos** | arriba, junto a la columna 1 | Secretos del oficio, Estandarte de calavera, Tótem Látigo de tormenta |
+| **2 · Defensivos externos** | abajo a la derecha (izquierda) | Mano de sacrificio, Supresión de dolor, Espíritu protector, Corteza de hierro, Vigilancia, Capullo de vida |
+| **4 · Resurrecciones en combate** | abajo a la derecha (centro) | Renacer, Reencarnación, Piedra de alma, Resucitar aliado, Agarre de Sanguinario |
+| **5 · Maná y utilidad** | abajo a la derecha (derecha) | Tótem Marea de maná, Estimular, Himno de esperanza, Revivir, Tótem Caminar con el viento |
+
+Todas las columnas tienen activado el **clic en línea**, que es lo que usa RaidCDCall para pedir el defensivo.
+
+**Cómo instalarla**
+1. Descarga [Configuracion-ExRT-5.4.8.zip](descargas/Configuracion-ExRT-5.4.8.zip?raw=1).
+2. **Cierra el juego por completo.**
+3. Ve a `World of Warcraft\WTF\Account\TU_CUENTA\SavedVariables\`.
+4. Si ya tienes un `ExRT.lua` ahí, **haz una copia** (por ejemplo, renómbralo a `ExRT.lua.bak`): este archivo **reemplaza** toda tu configuración de ExRT.
+5. Copia el `ExRT.lua` del zip en esa carpeta y abre el juego.
+
+**A tener en cuenta**
+- Las fuentes de las columnas son las de **ElvUI** y **Details**. Si no usas esos addons, cambia la fuente en *Raid cooldowns › Appearance › Font*.
+- Las posiciones son las de la pantalla del autor. Con otra resolución o escala de interfaz pueden quedar algo desplazadas; se mueven desde las opciones de ExRT.
+- Además de Raid Cooldowns, trae la posición de la barra de marcas, la nota y el aviso de banda lista, y el botón del minimapa. **No incluye** notas, registros de combates ni nombres de jugadores.
 
 ## Créditos
 
