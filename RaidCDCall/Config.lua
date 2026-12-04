@@ -61,6 +61,14 @@ local function Loc(fs, key)
 	return fs
 end
 
+-- Cambia la clave de un texto ya registrado (sigue respondiendo al cambio de idioma).
+local function SetLoc(fs, key)
+	for _, e in ipairs(textList) do
+		if e[1] == fs then e[2] = key break end
+	end
+	fs:SetText(ns.L[key])
+end
+
 local function Check(page, y, key, labelKey, descKey, opts)
 	opts = opts or {}
 	local b = CreateFrame("Button", nil, page)
@@ -176,6 +184,7 @@ local function Button(parent, textKey, w, primary, onClick)
 	b:SetScript("OnEnter", function(self) self:SetBackdropColor(unpack(over)) end)
 	b:SetScript("OnLeave", function(self) self:SetBackdropColor(unpack(base)) end)
 	b:SetScript("OnClick", onClick)
+	b.label = t
 	return b
 end
 
@@ -262,9 +271,10 @@ end
 local function BuildIcon(p)
 	Check(p, 0, "showIcon", "showicon", "showicon_d")
 	Check(p, -52, "sound", "sound", "sound_d")
-	Check(p, -104, "locked", "unlock", "unlock_d", { inverse = true, onChange = function() ns.ApplySettings() end })
-	Slider(p, -170, "iconSize", "size", 32, 128, 4, "suf_px")
-	Slider(p, -236, "duration", "seconds", 5, 30, 1, "suf_s")
+	Slider(p, -118, "iconSize", "size", 32, 128, 4, "suf_px")
+	Slider(p, -184, "duration", "seconds", 5, 30, 1, "suf_s")
+	-- Para mover el icono: "Probar alerta" y arrastrarlo. Esto lo devuelve al centro.
+	Button(p, "btn_resetpos", 150, false, function() ns.ResetPosition() end):SetPoint("TOPLEFT", 0, -256)
 end
 
 local function BuildMessages(p)
@@ -381,16 +391,17 @@ local function Build()
 	fline:SetHeight(1)
 	fline:SetPoint("BOTTOMLEFT", 1, 58)
 	fline:SetPoint("BOTTOMRIGHT", -1, 58)
-	Button(cfg, "btn_test", 130, true, function() ns.TestAlert() end):SetPoint("BOTTOMLEFT", 20, 16)
-	Button(cfg, "btn_resetpos", 150, false, function()
-		local db = ns.db
-		db.point, db.relPoint, db.x, db.y = nil, nil, nil, nil
-		ns.ApplySettings()
-	end):SetPoint("BOTTOMLEFT", 160, 16)
+	-- Probar alerta <-> Quitar prueba (vuelve solo cuando la prueba termina a los 10 s).
+	local testBtn = Button(cfg, "btn_test", 130, true, function() ns.ToggleTest() end)
+	testBtn:SetPoint("BOTTOMLEFT", 20, 16)
+	ns.OnTestChanged = function(testing)
+		SetLoc(testBtn.label, testing and "btn_untest" or "btn_test")
+	end
+	ns.OnTestChanged(ns.IsTesting())
 	Button(cfg, "btn_resetall", 130, false, function()
 		SlashCmdList.RAIDCDCALL("reset")
 		Refresh()
-	end):SetPoint("BOTTOMLEFT", 320, 16)
+	end):SetPoint("BOTTOMLEFT", 160, 16)
 
 	SelectTab(1)
 end
@@ -458,7 +469,7 @@ local function BuildMinimapButton()
 
 	mm:SetScript("OnClick", function(_, button)
 		if button == "RightButton" then
-			SlashCmdList.RAIDCDCALL("move")
+			ns.ToggleTest()
 		else
 			ns.ToggleConfig()
 		end

@@ -7,9 +7,9 @@
 ## Notes-ruRU: При клике на защитную способность в ExRT Raid Cooldowns предупреждает рейд, шепчет игроку и показывает значок на экране у тех, у кого установлен аддон.
 ## Notes-ptBR: Ao clicar em um defensivo no ExRT Raid Cooldowns, avisa a raide, sussurra ao jogador e mostra um ícone na tela para quem tiver o addon.
 ## Author: Vörn Technologies
-## Version: 2.1.1
+## Version: 2.2.5
 ## SavedVariables: RaidCDCallDB
-## Dependencies: ExRT
+## OptionalDeps: ExRT
 
 Vorn.lua
 Core.lua

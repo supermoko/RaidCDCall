@@ -21,20 +21,20 @@ T.es = {
 	size = "Tamaño del icono", seconds = "Segundos visible", suf_px = " px", suf_s = " s",
 	lbl_raid = "Aviso de banda", lbl_whisper = "Susurro", lbl_urgent = "Texto bajo el icono", hint_urgent = "se ve en pantalla",
 	vars_info = "{player} = quien debe tirarlo   {spell} = enlace del hechizo   {caller} = quien lo pide",
-	btn_test = "Probar alerta", btn_resetpos = "Reiniciar posición", btn_resetall = "Restaurar todo", btn_open = "Abrir configuración",
-	mm_left = "Clic izquierdo: abrir la configuración", mm_right = "Clic derecho: mover el icono de alerta",
+	btn_test = "Probar alerta", btn_untest = "Quitar prueba", btn_resetpos = "Reiniciar", btn_resetall = "Restaurar todo", btn_open = "Abrir configuración",
+	mm_left = "Clic izquierdo: abrir la configuración", mm_right = "Clic derecho: probar y mover el icono de alerta",
 	mm_drag = "Arrastrar: cambiar de sitio este botón",
 	def_raid = ">> {player}: usa {spell} AHORA <<",
 	def_whisper = "{caller} te pide usar {spell} ahora.",
 	def_urgent = "¡TÍRALO YA!",
-	alert_asks = "%s te pide", preview_label = "RaidCDCall: arrastra para mover",
+	alert_asks = "%s te pide", preview_label = "Arrastra para moverlo",
 	p_cd = "%s tiene %s en reutilización.", p_dead = "%s está muerto.", p_nogroup = "(sin grupo: solo local)",
-	p_noexrt = "No encontré ExRT > Raid Cooldowns (ExCD2); el addon no hará nada.",
+	p_noexrt = "Sin ExRT > Raid Cooldowns: no podrás pedir defensivos, pero sí recibirás los avisos con su icono.",
 	p_on = "activado", p_off = "desactivado", p_locked = "icono bloqueado",
 	p_unlocked = "icono desbloqueado: arrástralo para moverlo", p_reset = "valores por defecto restaurados",
 	p_lang = "idioma: %s",
 	p_noperm = "Solo el líder y los ayudantes pueden pedir defensivos.",
-	p_help = "/rcc (configuración)  /rcc test  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
+	p_help = "/rcc (configuración)  /rcc test [2|3]  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
 }
 
 T.en = {
@@ -51,20 +51,20 @@ T.en = {
 	size = "Icon size", seconds = "Seconds shown", suf_px = " px", suf_s = " s",
 	lbl_raid = "Raid warning", lbl_whisper = "Whisper", lbl_urgent = "Text under the icon", hint_urgent = "shown on screen",
 	vars_info = "{player} = who should use it   {spell} = spell link   {caller} = who is asking",
-	btn_test = "Test alert", btn_resetpos = "Reset position", btn_resetall = "Restore all", btn_open = "Open settings",
-	mm_left = "Left click: open settings", mm_right = "Right click: move the alert icon",
+	btn_test = "Test alert", btn_untest = "Remove test", btn_resetpos = "Reset", btn_resetall = "Restore all", btn_open = "Open settings",
+	mm_left = "Left click: open settings", mm_right = "Right click: test and move the alert icon",
 	mm_drag = "Drag: move this button",
 	def_raid = ">> {player}: use {spell} NOW <<",
 	def_whisper = "{caller} asks you to use {spell} now.",
 	def_urgent = "USE IT NOW!",
-	alert_asks = "%s asks you", preview_label = "RaidCDCall: drag to move",
+	alert_asks = "%s asks you", preview_label = "Drag to move it",
 	p_cd = "%s has %s on cooldown.", p_dead = "%s is dead.", p_nogroup = "(no group: local only)",
-	p_noexrt = "ExRT > Raid Cooldowns (ExCD2) not found; the addon will do nothing.",
+	p_noexrt = "No ExRT > Raid Cooldowns: you can't call defensives, but you will still get the alerts with their icon.",
 	p_on = "enabled", p_off = "disabled", p_locked = "icon locked",
 	p_unlocked = "icon unlocked: drag it to move it", p_reset = "defaults restored",
 	p_lang = "language: %s",
 	p_noperm = "Only the leader and assistants can call defensives.",
-	p_help = "/rcc (settings)  /rcc test  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
+	p_help = "/rcc (settings)  /rcc test [2|3]  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
 }
 
 T.ru = {
@@ -81,20 +81,20 @@ T.ru = {
 	size = "Размер значка", seconds = "Время показа", suf_px = " пикс.", suf_s = " с",
 	lbl_raid = "Объявление в рейд", lbl_whisper = "Шёпот", lbl_urgent = "Текст под значком", hint_urgent = "виден на экране",
 	vars_info = "{player} = кто должен применить   {spell} = ссылка на способность   {caller} = кто просит",
-	btn_test = "Проверить сигнал", btn_resetpos = "Сбросить позицию", btn_resetall = "Сбросить всё", btn_open = "Открыть настройки",
-	mm_left = "ЛКМ: открыть настройки", mm_right = "ПКМ: переместить значок сигнала",
+	btn_test = "Проверить сигнал", btn_untest = "Убрать тест", btn_resetpos = "Сбросить", btn_resetall = "Сбросить всё", btn_open = "Открыть настройки",
+	mm_left = "ЛКМ: открыть настройки", mm_right = "ПКМ: проверить и переместить значок сигнала",
 	mm_drag = "Перетащить: сдвинуть эту кнопку",
 	def_raid = ">> {player}: используй {spell} СЕЙЧАС <<",
 	def_whisper = "{caller} просит тебя использовать {spell} сейчас.",
 	def_urgent = "ИСПОЛЬЗУЙ СЕЙЧАС!",
-	alert_asks = "%s просит", preview_label = "RaidCDCall: перетащите, чтобы переместить",
+	alert_asks = "%s просит", preview_label = "Перетащите, чтобы переместить",
 	p_cd = "У %s %s на перезарядке.", p_dead = "%s мёртв.", p_nogroup = "(нет группы: только локально)",
-	p_noexrt = "ExRT > Raid Cooldowns (ExCD2) не найден; аддон ничего не будет делать.",
+	p_noexrt = "ExRT > Raid Cooldowns не найден: вы не сможете запрашивать защитные способности, но будете получать оповещения со значком.",
 	p_on = "включён", p_off = "отключён", p_locked = "значок заблокирован",
 	p_unlocked = "значок разблокирован: перетащите его", p_reset = "настройки по умолчанию восстановлены",
 	p_lang = "язык: %s",
 	p_noperm = "Запрашивать защитные способности могут только лидер и помощники.",
-	p_help = "/rcc (настройки)  /rcc test  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
+	p_help = "/rcc (настройки)  /rcc test [2|3]  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
 }
 
 T.pt = {
@@ -111,20 +111,20 @@ T.pt = {
 	size = "Tamanho do ícone", seconds = "Segundos visível", suf_px = " px", suf_s = " s",
 	lbl_raid = "Aviso de raide", lbl_whisper = "Sussurro", lbl_urgent = "Texto sob o ícone", hint_urgent = "aparece na tela",
 	vars_info = "{player} = quem deve usar   {spell} = link da magia   {caller} = quem pede",
-	btn_test = "Testar alerta", btn_resetpos = "Redefinir posição", btn_resetall = "Restaurar tudo", btn_open = "Abrir configurações",
-	mm_left = "Clique esquerdo: abrir configurações", mm_right = "Clique direito: mover o ícone de alerta",
+	btn_test = "Testar alerta", btn_untest = "Remover teste", btn_resetpos = "Redefinir", btn_resetall = "Restaurar tudo", btn_open = "Abrir configurações",
+	mm_left = "Clique esquerdo: abrir configurações", mm_right = "Clique direito: testar e mover o ícone de alerta",
 	mm_drag = "Arrastar: mudar este botão de lugar",
 	def_raid = ">> {player}: use {spell} AGORA <<",
 	def_whisper = "{caller} pede para você usar {spell} agora.",
 	def_urgent = "USE AGORA!",
-	alert_asks = "%s pede", preview_label = "RaidCDCall: arraste para mover",
+	alert_asks = "%s pede", preview_label = "Arraste para movê-lo",
 	p_cd = "%s está com %s em recarga.", p_dead = "%s está morto.", p_nogroup = "(sem grupo: apenas local)",
-	p_noexrt = "ExRT > Raid Cooldowns (ExCD2) não encontrado; o addon não fará nada.",
+	p_noexrt = "Sem ExRT > Raid Cooldowns: você não poderá pedir defensivos, mas receberá os avisos com o ícone.",
 	p_on = "ativado", p_off = "desativado", p_locked = "ícone bloqueado",
 	p_unlocked = "ícone desbloqueado: arraste-o para movê-lo", p_reset = "valores padrão restaurados",
 	p_lang = "idioma: %s",
 	p_noperm = "Apenas o líder e os assistentes podem pedir defensivos.",
-	p_help = "/rcc (configurações)  /rcc test  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
+	p_help = "/rcc (configurações)  /rcc test [2|3]  /rcc move  /rcc on|off  /rcc lang es|en|ru|pt|auto  /rcc reset",
 }
 
 local BY_CLIENT = { esES = "es", esMX = "es", enUS = "en", enGB = "en", ruRU = "ru", ptBR = "pt", ptPT = "pt" }
@@ -179,7 +179,6 @@ local DEFAULTS = {
 	sound = true,
 	showMinimap = true,
 	minimapAngle = 215,
-	locked = true,
 	iconSize = 64,
 	duration = 15,
 	throttle = 3,
@@ -449,11 +448,9 @@ SlashCmdList.RAIDCDCALL = function(msg)
 	if cmd == "" or cmd == "config" then
 		ns.ToggleConfig()
 	elseif cmd == "test" then
-		ns.TestAlert()
+		ns.TestAlert(rest)
 	elseif cmd == "move" then
-		ns.SetLocked(not db.locked)
-		Print(db.locked and L.p_locked or L.p_unlocked)
-		ns.RefreshConfig()
+		ns.ToggleTest()
 	elseif cmd == "on" or cmd == "off" then
 		db.enabled = (cmd == "on")
 		Print(db.enabled and L.p_on or L.p_off)
