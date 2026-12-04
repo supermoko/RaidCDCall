@@ -10,11 +10,24 @@ Cuando el líder o un ayudante hace clic en un defensivo de la lista de Raid Coo
 
 > **Versión 2.2.5 — versión modificada** del addon original de **[isaias4029](https://github.com/isaias4029)** (Vörn Technologies). Los cambios están detallados más abajo y en [CHANGELOG.md](CHANGELOG.md).
 
+![RaidCDCall 2.2.5 en WoW 5.4.8](docs/captura-juego.png)
+
+*Alerta de prueba con «Aura de devoción» («Arrastra para moverlo»), la ventana de configuración en la pestaña General con el botón «Quitar prueba», y a la izquierda la lista de Raid Cooldowns de ExRT.*
+
+## Descargas
+
+| Addon | Versión | Descarga |
+|---|---|---|
+| **RaidCDCall** | 2.2.5 | **Code › Download ZIP** (carpeta `RaidCDCall`) |
+| **Exorsus Raid Tools (ExRT)** — compatible con WoW 5.4.8 | 2567 (`Interface 50400`) | [ExRT-2567-WoW-5.4.8.zip](descargas/ExRT-2567-WoW-5.4.8.zip?raw=1) |
+
+ExRT solo hace falta para **pedir** defensivos (líder y ayudantes). Para **recibir** los avisos basta con RaidCDCall.
+
 ## Créditos
 
 - **Autor original:** [isaias4029](https://github.com/isaias4029) — Vörn Technologies. Idea, diseño y todo el código base del addon (versión 2.1.1): integración con ExRT Raid Cooldowns, avisos de banda y susurros, mensajes de addon entre jugadores, alerta con icono, ventana de configuración, botón del minimapa, 4 idiomas y la marca Vörn Technologies.
 - **Modificaciones (2.2.0 – 2.2.5):** [supermoko](https://github.com/supermoko).
-- **Requiere (solo para pedir defensivos):** [Exorsus Raid Tools (ExRT)](https://www.curseforge.com/wow/addons/exorsus-raid-tools).
+- **Requiere (solo para pedir defensivos):** Exorsus Raid Tools (ExRT), de **ykiigor**. Aquí se incluye la versión 2567 para WoW 5.4.8 sin modificar, solo para facilitar la descarga; todo el mérito de ExRT es de su autor.
 
 El crédito y el logo de Vörn Technologies se mantienen dentro del addon (ventana de configuración y Interfaz > AddOns).
 
@@ -22,7 +35,7 @@ El crédito y el logo de Vörn Technologies se mantienen dentro del addon (venta
 
 1. Descarga el zip de este repositorio (**Code › Download ZIP**).
 2. Copia la carpeta `RaidCDCall` en `World of Warcraft/Interface/AddOns/`.
-3. Para pedir defensivos necesitas también **ExRT**. Para solo recibir los avisos basta con RaidCDCall.
+3. Si vas a pedir defensivos, descarga también [ExRT para 5.4.8](descargas/ExRT-2567-WoW-5.4.8.zip?raw=1) y copia su carpeta `ExRT` en la misma carpeta `AddOns`. Para solo recibir los avisos basta con RaidCDCall.
 4. Cierra el juego por completo y vuelve a abrirlo (un `/reload` no basta la primera vez).
 5. Escribe `/rcc test`: debe aparecer el icono de prueba.
 
