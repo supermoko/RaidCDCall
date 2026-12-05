@@ -18,7 +18,7 @@ Cuando el líder o un ayudante pide un defensivo desde **ExRT > Raid Cooldowns**
 
 | | Qué es | Descarga directa | Cómo se instala |
 |---|---|---|---|
-| **1** | **RaidCDCall 2.2.5** — el addon. Funciona solo: con él ya recibes los avisos. | [RaidCDCall-main.zip](https://github.com/supermoko/RaidCDCall/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-raidcdcall) |
+| **1** | **RaidCDCall 2.2.5** — el addon. Funciona solo: con él ya recibes los avisos. | [RaidCDCall-2.2.5.zip](descargas/RaidCDCall-2.2.5.zip?raw=1) | [Ir a la instalación ↓](#instalar-raidcdcall) |
 | **2** | **Exorsus Raid Tools (ExRT) 2567** — *adicional*, solo para el líder y los ayudantes que piden defensivos. | [ExRT-2567-WoW-5.4.8.zip](descargas/ExRT-2567-WoW-5.4.8.zip?raw=1) | [Ir a la instalación ↓](#instalar-exrt) |
 | **3** | **Configuración de ExRT** — *opcional*, Raid Cooldowns ya configurado y colocado. | [Configuracion-ExRT-5.4.8.zip](descargas/Configuracion-ExRT-5.4.8.zip?raw=1) | [Ir a la instalación ↓](#instalar-configuracion) |
 
@@ -41,8 +41,8 @@ Cuando el líder o un ayudante pide un defensivo desde **ExRT > Raid Cooldowns**
 <a id="instalar-raidcdcall"></a>
 ## Instalación
 
-1. Descarga [RaidCDCall-main.zip](https://github.com/supermoko/RaidCDCall/archive/refs/heads/main.zip).
-2. Ábrelo y copia la carpeta **`RaidCDCall`** (la que está dentro de `RaidCDCall-main`) en `World of Warcraft\Interface\AddOns\`.
+1. Descarga [RaidCDCall-2.2.5.zip](descargas/RaidCDCall-2.2.5.zip?raw=1).
+2. Ábrelo y copia la carpeta **`RaidCDCall`** en `World of Warcraft\Interface\AddOns\`.
 3. Cierra el juego por completo y vuelve a abrirlo (un `/reload` no basta la primera vez).
 4. Escribe `/rcc test`: debe aparecer el icono de prueba.
 
